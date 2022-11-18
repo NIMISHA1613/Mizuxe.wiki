@@ -1,6 +1,6 @@
 ## All About the Project/ Description
-A theme designed for promoting an imaginary book called MIZUXE. This project was built using Bootstrap 4 from Brad Traversy's Bootstrap course on Udemy. Here I use Bootstrap, HTML, CSS Front end JS.
-The whole website is responsive. There is a custom navigation bar with a fixed position at the top (using metaphor, it is designed of a hamburger shape which becomes a hamburger menu on mobile devices), a showcase area, an inline form, and an accordion future used in the about section. jQuery is used to get a smooth scrolling effect.
+A responsive theme template designed for promoting an imaginary book store online called MIZUXE. This project is built using a tech stack such as Bootstrap 4. Here I use Bootstrap, HTML, CSS Front end JS.
+The whole website is responsive. There is a custom navigation bar with a position that is fixed at the top (using metaphor, it is designed of a hamburger shape which becomes a hamburger menu on mobile devices), a showcase area, an inline form, and an accordion feature that is used in the about section, a snapshot of the same is added below for more clarity also jQuery is used to get a smooth scrolling effect.
 
 ## Features of this project
 1. The whole template website is Responsive because of bootstrap.
@@ -11,7 +11,7 @@ The whole website is responsive. There is a custom navigation bar with a fixed p
 ### For installation steps, please refer to the README.md file.
 
 ## Description regarding the License added: 
-Added MIT license as an open source software license to this project as it gives users the permission to reuse the code for any purpose, it is easily available and is widely used and accepted.
+Added MIT license as an open-source software license to this project as it permits users to reuse the code for any purpose, it is easily available and is widely used and accepted.
 
 ## Navigation bar look on the screen positioned on the top
 Below is an image of the same for reference
